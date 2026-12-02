@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using the following metadata."
+title: "DisasterIQ: Disaster Response Intelligence and Resource Allocation Optimization"
+authors:
+  - family-names: "Birim İlgün"
+    given-names: "Gülseren"
+version: "1.0.0"
+type: software
+repository-code: "https://github.com/gulseren-birim/DisasterIQ"
+abstract: "A research-driven decision-support framework integrating geospatial risk intelligence, social vulnerability analysis, scenario-based aid demand estimation, and fairness-aware resource allocation optimization."
+keywords:
+  - Disaster Response
+  - Disaster Resilience
+  - Resource Allocation
+  - Mathematical Optimization
+  - Decision Science
+  - Geospatial Analytics
+  - Social Vulnerability
+  - Humanitarian Logistics
