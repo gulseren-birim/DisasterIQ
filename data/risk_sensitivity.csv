@@ -1,0 +1,6 @@
+vulnerability_weight,changed_vs_baseline,Low,Unknown,Critical,Moderate,High
+0.0,5,6905,1142,5.0,3,2
+0.25,2,6906,1142,3.0,2,4
+0.5,0,6906,1142,2.0,3,4
+0.75,4,6906,1142,0.0,5,4
+1.0,6,6907,1142,0.0,5,3
