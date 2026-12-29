@@ -3,11 +3,11 @@
 
 All notable changes to DisasterIQ are documented in this file.
 
-## [1.0.1] - Unreleased
+## [1.0.1] - Research Documentation & Reproducibility Update
 
 ### Added
-- Zenodo metadata for research software preservation.
-- Structured version history and changelog.
+- Research reproducibility and benchmark verification guide.
+- Cross-linked research documentation in README.md.
 
 ### Improved
 - Academic citation metadata in CITATION.cff.
