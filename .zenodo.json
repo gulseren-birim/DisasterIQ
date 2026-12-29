@@ -1,0 +1,37 @@
+
+{
+  "title": "DisasterIQ: Disaster Response Intelligence and Resource Allocation Optimization",
+  "description": "DisasterIQ is an independent research software prototype integrating geospatial risk intelligence, social vulnerability analysis, scenario-based humanitarian demand estimation, and fairness-aware resource allocation optimization. The framework explores data-driven decision support for disaster response through mathematical optimization, comparative benchmarking, and sensitivity analysis. Its initial case study focuses on the 2019 Ridgecrest earthquake in California, United States. Results represent scenario-based research findings rather than validated operational outcomes.",
+  "creators": [
+    {
+      "name": "Birim İlgün, Gülseren",
+      "orcid": "0009-0007-5754-944X"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.1",
+  "language": "eng",
+  "keywords": [
+    "Disaster Response",
+    "Disaster Resilience",
+    "Resource Allocation",
+    "Mathematical Optimization",
+    "Decision Science",
+    "Geospatial Analytics",
+    "Social Vulnerability",
+    "Humanitarian Logistics",
+    "Supply Chain Resilience",
+    "Operations Research",
+    "Fairness-Aware Optimization",
+    "Decision Support Systems"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/gulseren-birim/DisasterIQ",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
