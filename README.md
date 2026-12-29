@@ -1,5 +1,8 @@
 # DisasterIQ
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25752357.svg)](https://doi.org/10.5281/zenodo.25752357)
+
+
 ### Disaster Response Intelligence & Resource Allocation Optimization
 
 **Research Prototype | Version 1.0 | December 2026**
