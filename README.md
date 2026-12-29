@@ -106,6 +106,24 @@ Risk thresholds, demand parameters, and allocation constraints are experimental 
 
 The framework is intended for research and methodological exploration, not real-world emergency response decisions.
 
+## Research Reproducibility
+
+DisasterIQ provides an automated benchmark verification
+script and a documented computational research workflow.
+
+- [Reproducibility Guide](REPRODUCIBILITY.md)
+- [Technical Research Report](research/technical_report.md)
+- [Data Sources and Provenance](DATA_SOURCES.md)
+- [Version History](CHANGELOG.md)
+- [Citation Metadata](CITATION.cff)
+
+The verification procedure checks 12 weighted unmet demand
+benchmark values across four resource capacity scenarios.
+
+These results represent computational research findings,
+not independently validated operational outcomes.
+
+
 ## Author
 
 **Gülseren Birim İlgün**
